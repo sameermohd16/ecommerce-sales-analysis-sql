@@ -19,8 +19,7 @@ Investigate the reason for sudden increase of orders in march to expand the busi
 
 
 3
-around 90 % of orders i.e. 408 were delivered successfully.
-49 were pending and 43 were cancelled
+81% of orders i.e. 408 were delivered successfully,49(10%) were pending and 43(9%) were cancelled
 
 High delivery rate indicates the customer fulfillment while pending and cancelled orders should be monitored closely
 
