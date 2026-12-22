@@ -77,7 +77,7 @@ The analysis answers the following business questions:
 📈 Key Findings
 
 - The business has an active customer base with 100 customers and 500 orders.
-- Approximately 90% of orders were successfully delivered.
+- Approximately 81% of orders were successfully delivered.
 - Customer orders increased steadily until March and remained relatively stable afterward.
 - Customer distribution is concentrated in a few states and cities.
 - Cookware Set is the highest-selling product based on units sold.
