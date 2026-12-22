@@ -81,7 +81,7 @@ has various product categories listed which makes customers choose across variou
 while maintaining the stock we need to increase on various product catalog further to attract customer needs
 
 12
-Electronics 356 and Sports 350 categories have sold highest number of product units
+Fashion 359 Electronics 356,Sports 350 categories have sold highest number of product units
 5 categories have sold there units above 300 which tells that product selling is even and maintained properly
 categories like beauty 295, groceries 257, accessories 237 have less units sold
 
