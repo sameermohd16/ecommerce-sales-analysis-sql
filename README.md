@@ -81,7 +81,7 @@ The analysis answers the following business questions:
 - Customer orders increased steadily until March and remained relatively stable afterward.
 - Customer distribution is concentrated in a few states and cities.
 - Cookware Set is the highest-selling product based on units sold.
-- Electronics and Sports categories recorded the highest sales volume.
+- Fashion and Electronics categories recorded the highest sales volume.
 - Customers purchase an average of 2.39 different products and 4.98 units per order.
 - The product catalog contains both premium and budget-friendly products.
 
